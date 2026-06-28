@@ -30,13 +30,13 @@ Aplikasi Android yang menyediakan informasi mengenai flora dan fauna endemik Ind
 
 ### Splash Screen
 
-![Splash](images/SplashScreen.jng)
+![Splash](images/SplashScreen.jpg)
 
 ---
 
 ### Home (Hewan)
 
-![Home Hewan](images/home-hewan.jng)
+![Home Hewan](images/home-hewan.jpg)
 
 ---
 
